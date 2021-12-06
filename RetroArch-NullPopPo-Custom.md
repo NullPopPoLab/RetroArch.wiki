@@ -1,5 +1,3 @@
-# RetroArch NullPopPo-Custom
-
 [RetroArch](https://www.retroarch.com/) の個人的不満箇所を改善するのが目的。
 あくまで個人的ということで、本家にプルリクとかしないよ。
 
